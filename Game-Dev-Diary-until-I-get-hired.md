@@ -20,3 +20,5 @@
 
 **Dev Notes:** \
 FINALLY. That was by far the most complicated algorithm I’ve ever implemented, the algebra and trigonometry were really intense. I originally tried to do so by performing 1-D elastic collisions for the X and Y velocities, calculating how many degrees a reflection across the perpendicular angle of the opposing surface would be, and then rotating the vectors by that amount. I did get this working and the scalar quantities were correct, however it didn’t account for the masses of the objects and how that influences the vector’s direction. I realized I should have just rotated the vectors such that the surface angles they were colliding with are parallel to the x-axis, perform the collision, negate the one value for a reflection across a 90-degree perpendicular, and then rotate them back. Once I started to research that, I immediately came across the simplified solution for this at the bottom of [this Wikipedia article](https://en.wikipedia.org/wiki/Elastic_collision#Two-dimensional_collision_with_two_moving_objects). You a real one for that Wikipedia.
+
+---
