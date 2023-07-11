@@ -27,7 +27,7 @@ FINALLY. That was by far the most complicated algorithm I’ve ever implemented,
 &nbsp;
 &nbsp;
 
-# Day 2 - 07/07/23
+# Day 2: 07/07/23
 
 **Today I:**
 * Fixed the 2-D elastic collision algorithm, movement is now very smooth.
@@ -56,7 +56,7 @@ The 2-D collision algorithm just had a typo. I’m silly goofy like that.
 &nbsp;
 &nbsp;
 
-# Day 3 - 07/09/23
+# Day 3: 07/09/23
 
 **Today I:**
 * Upgraded the hitbox detection to polygons using the separating axis theorem.
@@ -83,7 +83,7 @@ All this trigonometry is making my brain rot.
 &nbsp;
 &nbsp;
 
-# Day 4 - 07/10/23
+# Day 4: 07/10/23
 
 **Today I:**
 * Continued point of contact calculations with the separating axis theorem. It’s successfully returning normalized contact and tangent angles, just need to implement it in the actual game.
